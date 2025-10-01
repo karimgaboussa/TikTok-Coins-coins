@@ -1,0 +1,5 @@
+{
+  "name": "TikTok Get Coins UI",
+  "description": "A React application that replicates the user interface for recharging coins, similar to TikTok's 'Get Coins' page. Users can select from predefined coin packages or a custom amount and proceed to a simulated payment step.",
+  "requestFramePermissions": []
+}
